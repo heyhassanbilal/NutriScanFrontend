@@ -66,7 +66,7 @@ export default function App() {
     formData.append('pdf', file);
 
     try {
-      const response = await fetch('http://localhost:3001/api/extract', {
+      const response = await fetch('https://nutriscanbackend.onrender.com/api/extract', {
         method: 'POST',
         body: formData,
       });
